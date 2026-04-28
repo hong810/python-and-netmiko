@@ -1,0 +1,17 @@
+system-view
+interface GigabitEthernet 0/0/0
+ip address 192.168.122.10 24
+quit
+stelnet server enable
+ssh user admin authentication-type password
+user-interface vty 0 4
+authentication-mode aaa
+protocol inbound ssh
+quit
+aaa
+local-user admin password cipher admin123
+local-user admin privilege level 3
+local-user admin service-type ssh
+quit
+rsa local-key-pair create
+save
