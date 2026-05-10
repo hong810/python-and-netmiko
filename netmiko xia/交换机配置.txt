@@ -1,0 +1,24 @@
+system-view
+sysname S5
+vlan batch 100
+interface Vlanif100
+ ip address 192.168.122.45 255.255.255.0
+interface GigabitEthernet 0/0/1
+ port link-type access
+ port default vlan 100
+quit
+aaa
+ local-user python password cipher 123
+ local-user python service-type ssh
+ local-user python privilege level 15 
+ local-user python service-type ssh terminal
+quit
+stelnet server enable
+user-interface vty 0 4
+ authentication-mode aaa
+ protocol inbound ssh
+quit
+ssh user python service-type stelnet
+ssh server compatible-ssh1x enable
+ssh user python authentication-type password
+rsa local-key-pair create

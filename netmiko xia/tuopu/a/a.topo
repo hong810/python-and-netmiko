@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UNICODE" ?>
+<topo version="1.3.00.100">
+    <devices>
+        <dev id="441395CB-B82B-4898-9A6A-9D374B74E526" name="LSW3" poe="0" model="S5700" settings="" system_mac="4C-1F-CC-C5-5D-0C" com_port="2002" bootmode="0" cx="383.000000" cy="343.000000" edit_left="410" edit_top="397">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="GE" count="24" />
+            </slot>
+        </dev>
+        <dev id="EE038A4D-E53A-4450-8627-92B120110784" name="LSW6" poe="0" model="S5700" settings="" system_mac="4C-1F-CC-58-51-E2" com_port="2005" bootmode="0" cx="494.000000" cy="179.000000" edit_left="521" edit_top="233">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="GE" count="24" />
+            </slot>
+        </dev>
+        <dev id="31AE1C66-2A8E-4e9e-A0E7-C9DAC1B7A51E" name="Cloud1" poe="0" model="Cloud" settings="" system_mac="" com_port="0" bootmode="0" cx="192.500000" cy="161.500000" edit_left="235" edit_top="246">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="Ethernet" count="2" />
+                <interface sztype="Ethernet" interfacename="GE" count="0" />
+                <interface sztype="Serial" interfacename="Serial" count="0" />
+                <interfaceMap sztype="Ethernet" interfacename="Ethernet" displayNo="1" remoteDisplayNo="2" adapterUid="" isOpen="0" udpPort="0" peerIPAdd="0.0.0.0" peerIP="0" peerPort="0" />
+                <interfaceMap sztype="Ethernet" interfacename="Ethernet" displayNo="2" remoteDisplayNo="1" adapterUid="\Device\NPF_{9EE20F50-4E63-464C-872F-D909E9AD360B}" isOpen="1" udpPort="0" peerIPAdd="0.0.0.0" peerIP="0" peerPort="0" />
+            </slot>
+        </dev>
+        <dev id="BF15D691-1702-42ce-AFFA-748C52D8D7E3" name="AR1" poe="0" model="AR2220" settings="" system_mac="00-E0-FC-0E-04-5B" com_port="2006" bootmode="0" cx="556.000000" cy="41.000000" edit_left="583" edit_top="95">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="GE" count="1" />
+                <interface sztype="Ethernet" interfacename="GE" count="2" />
+            </slot>
+        </dev>
+        <dev id="E2EC173A-6088-4717-92ED-482370071E1D" name="LSW1" poe="0" model="S5700" settings="" system_mac="4C-1F-CC-59-7F-5E" com_port="2000" bootmode="0" cx="749.000000" cy="185.000000" edit_left="776" edit_top="239">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="GE" count="24" />
+            </slot>
+        </dev>
+        <dev id="27A5482C-50B1-4bbb-A9A0-8686A7D2B8E7" name="LSW2" poe="0" model="S5700" settings="" system_mac="4C-1F-CC-3F-6E-2F" com_port="2001" bootmode="0" cx="205.000000" cy="338.000000" edit_left="232" edit_top="392">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="GE" count="24" />
+            </slot>
+        </dev>
+        <dev id="07E77622-7F54-4d05-8DA3-89870BADB1EA" name="LSW4" poe="0" model="S5700" settings="" system_mac="4C-1F-CC-18-60-68" com_port="2003" bootmode="0" cx="560.000000" cy="348.000000" edit_left="587" edit_top="402">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="GE" count="24" />
+            </slot>
+        </dev>
+        <dev id="B2EBF6C7-399B-4d4f-81F2-97010F312011" name="LSW5" poe="0" model="S5700" settings="" system_mac="4C-1F-CC-6C-0E-06" com_port="2004" bootmode="0" cx="755.000000" cy="348.000000" edit_left="782" edit_top="402">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="GE" count="24" />
+            </slot>
+        </dev>
+    </devices>
+    <lines>
+        <line srcDeviceID="31AE1C66-2A8E-4e9e-A0E7-C9DAC1B7A51E" destDeviceID="EE038A4D-E53A-4450-8627-92B120110784">
+            <interfacePair lineName="Copper" srcIndex="0" srcBoundRectIsMoved="1" srcBoundRect_X="299.395386" srcBoundRect_Y="204.450317" srcOffset_X="-2.000000" srcOffset_Y="5.000000" tarIndex="23" tarBoundRectIsMoved="1" tarBoundRect_X="477.817291" tarBoundRect_Y="205.698029" tarOffset_X="-44.000000" tarOffset_Y="-21.000000" />
+        </line>
+        <line srcDeviceID="EE038A4D-E53A-4450-8627-92B120110784" destDeviceID="E2EC173A-6088-4717-92ED-482370071E1D">
+            <interfacePair lineName="Copper" srcIndex="0" srcBoundRectIsMoved="1" srcBoundRect_X="564.171814" srcBoundRect_Y="207.015808" srcOffset_X="24.000000" srcOffset_Y="-20.000000" tarIndex="0" tarBoundRectIsMoved="1" tarBoundRect_X="732.828186" tarBoundRect_Y="210.984192" tarOffset_X="-26.000000" tarOffset_Y="9.000000" />
+        </line>
+        <line srcDeviceID="EE038A4D-E53A-4450-8627-92B120110784" destDeviceID="27A5482C-50B1-4bbb-A9A0-8686A7D2B8E7">
+            <interfacePair lineName="Copper" srcIndex="1" srcBoundRectIsMoved="1" srcBoundRect_X="483.164459" srcBoundRect_Y="226.816086" srcOffset_X="-75.000000" srcOffset_Y="-7.000000" tarIndex="0" tarBoundRectIsMoved="0" tarBoundRect_X="269.835541" tarBoundRect_Y="344.183899" tarOffset_X="0.000000" tarOffset_Y="0.000000" />
+        </line>
+        <line srcDeviceID="EE038A4D-E53A-4450-8627-92B120110784" destDeviceID="441395CB-B82B-4898-9A6A-9D374B74E526">
+            <interfacePair lineName="Copper" srcIndex="2" srcBoundRectIsMoved="1" srcBoundRect_X="496.794922" srcBoundRect_Y="241.762436" srcOffset_X="-72.000000" srcOffset_Y="21.000000" tarIndex="0" tarBoundRectIsMoved="0" tarBoundRect_X="434.205078" tarBoundRect_Y="334.237549" tarOffset_X="0.000000" tarOffset_Y="0.000000" />
+        </line>
+        <line srcDeviceID="EE038A4D-E53A-4450-8627-92B120110784" destDeviceID="07E77622-7F54-4d05-8DA3-89870BADB1EA">
+            <interfacePair lineName="Copper" srcIndex="3" srcBoundRectIsMoved="1" srcBoundRect_X="536.709229" srcBoundRect_Y="246.225098" srcOffset_X="-34.000000" srcOffset_Y="30.000000" tarIndex="0" tarBoundRectIsMoved="1" tarBoundRect_X="571.290771" tarBoundRect_Y="334.774902" tarOffset_X="13.000000" tarOffset_Y="2.000000" />
+        </line>
+        <line srcDeviceID="EE038A4D-E53A-4450-8627-92B120110784" destDeviceID="B2EBF6C7-399B-4d4f-81F2-97010F312011">
+            <interfacePair lineName="Copper" srcIndex="4" srcBoundRectIsMoved="1" srcBoundRect_X="557.248352" srcBoundRect_Y="229.471146" srcOffset_X="25.000000" srcOffset_Y="-2.000000" tarIndex="0" tarBoundRectIsMoved="1" tarBoundRect_X="745.751648" tarBoundRect_Y="351.528839" tarOffset_X="8.000000" tarOffset_Y="-14.000000" />
+        </line>
+    </lines>
+    <shapes />
+    <txttips />
+</topo>

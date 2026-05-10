@@ -1,0 +1,11 @@
+from netmiko import ConnectHandler
+
+sw1 = {
+    'device_type': 'huawei',
+    'ip': '192.168.122.41',
+    'username': 'python',
+    'password': '123'
+}
+
+with ConnectHandler(**sw1) as connect:
+    print("已经成功登录交换机" + sw1['ip'])
